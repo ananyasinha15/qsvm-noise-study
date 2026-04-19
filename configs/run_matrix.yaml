@@ -1,7 +1,6 @@
 experiments:
   # --- Synthetic: make_moons ---
   - configs/make_moons_dataset/0_hyperparameter_selection/moons_b0_classical_C_sweep.yaml
-  - configs/make_moons_dataset/0_hyperparameter_selection/moons_b1_qsvm_statevector_C_sweep.yaml
   - configs/make_moons_dataset/0_hyperparameter_selection/moons_b2_qsvm_statevector_reps_sweep.yaml
   - configs/make_moons_dataset/0_hyperparameter_selection/moons_b3_qsvm_shots_sweep.yaml
   - configs/make_moons_dataset/1_baselines/moons_b4_classical_baseline.yaml

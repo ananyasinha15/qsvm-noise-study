@@ -43,7 +43,6 @@ This project investigates the impact of quantum noise on Quantum Support Vector 
 │   ├── make_moons_dataset
 │   │   ├── 0_hyperparameter_selection
 │   │   │   ├── moons_b0_classical_C_sweep.yaml
-│   │   │   ├── moons_b1_qsvm_statevector_C_sweep.yaml
 │   │   │   ├── moons_b2_qsvm_statevector_reps_sweep.yaml
 │   │   │   └── moons_b3_qsvm_shots_sweep.yaml
 │   │   ├── 1_baselines
