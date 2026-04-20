@@ -161,14 +161,14 @@ def plot_kernel_time_by_channel(channel: str):
 
 
 if __name__ == "__main__":
-    # # Accuracy vs strength for each channel
-    # for channel in ["depol", "amplitude", "phase"]:
-    #     plot_accuracy_by_channel(channel)
+    # Accuracy vs strength for each channel
+    for channel in ["depol", "amplitude", "phase"]:
+        plot_accuracy_by_channel(channel)
 
     # For each dataset: all channels + baseline
     for dataset in ["moons", "banknote", "banknote_pca"]:
         plot_dataset_channels_vs_baseline(dataset)
 
-    # # Kernel time vs strength
-    # for channel in ["depol", "amplitude", "phase"]:
-    #     plot_kernel_time_by_channel(channel)
+    # Kernel time vs strength
+    for channel in ["depol", "amplitude", "phase"]:
+        plot_kernel_time_by_channel(channel)
